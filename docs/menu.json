@@ -1,0 +1,42 @@
+{
+  "cafe_name": "El Toredo Cafe Bar Lounge",
+  "menu_categories": [
+    {
+      "category": "Coffee & Hot Drinks",
+      "items": [
+        {"name": "Espresso", "description": "Classic Italian espresso", "price": "€2.50"},
+        {"name": "Cappuccino", "description": "Espresso with steamed milk foam", "price": "€3.50"},
+        {"name": "Latte Macchiato", "description": "Layered espresso with milk", "price": "€3.80"},
+        {"name": "Americano", "description": "Espresso with hot water", "price": "€3.00"},
+        {"name": "Hot Chocolate", "description": "Rich chocolate drink", "price": "€3.50"}
+      ]
+    },
+    {
+      "category": "Cold Drinks & Refreshments",
+      "items": [
+        {"name": "Iced Coffee", "description": "Cold brew with ice", "price": "€4.00"},
+        {"name": "Fresh Juices", "description": "Orange, apple, or mixed", "price": "€4.50"},
+        {"name": "Smoothies", "description": "Fresh fruit smoothies", "price": "€5.50"},
+        {"name": "Soft Drinks", "description": "Various options", "price": "€3.00"}
+      ]
+    },
+    {
+      "category": "Breakfast & Light Bites",
+      "items": [
+        {"name": "Continental Breakfast", "description": "Bread, butter, jam, coffee", "price": "€7.50"},
+        {"name": "Berlin Breakfast", "description": "Eggs, cheese, ham, bread", "price": "€9.50"},
+        {"name": "Croissant", "description": "Fresh butter croissant", "price": "€3.00"},
+        {"name": "Cake of the Day", "description": "Ask for today's selection", "price": "€4.50"}
+      ]
+    },
+    {
+      "category": "Bar & Cocktails",
+      "items": [
+        {"name": "House Wine", "description": "Red or white", "price": "€4.50"},
+        {"name": "Beer Selection", "description": "Local and international", "price": "€4.00"},
+        {"name": "Classic Cocktails", "description": "Various cocktails available", "price": "€8.00"},
+        {"name": "Aperol Spritz", "description": "The Berlin favorite", "price": "€7.50"}
+      ]
+    }
+  ]
+}

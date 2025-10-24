@@ -1,0 +1,29 @@
+{
+  "google_rating": "4.3/5",
+  "total_reviews": "Based on Google users",
+  "facebook_likes": "135",
+  "facebook_visits": "165",
+  "reviews": [
+    {
+      "author": "Google User",
+      "rating": 4,
+      "text": "Great location near the Labyrinth Children's Museum. Cozy atmosphere with good breakfast options.",
+      "date": "2024",
+      "source": "Google"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Gemütliche Bar mit entspannter Atmosphäre. Perfect spot for drinks in Wedding!",
+      "date": "2024",
+      "source": "Google"
+    },
+    {
+      "author": "Facebook Visitor",
+      "rating": 4,
+      "text": "Nice cafe bar lounge in Gesundbrunnen. Good for meeting friends and enjoying beverages.",
+      "date": "2024",
+      "source": "Facebook"
+    }
+  ]
+}
